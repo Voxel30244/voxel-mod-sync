@@ -1,0 +1,33 @@
+{
+  "$comment_update_at": "https://sms.oxydien.dev/?ref=heads",
+  "$schema": "https://raw.githubusercontent.com/oxydien/simple-mod-sync/refs/heads/main/schema.json",
+  "environment": {
+    "mc_loader": "fabric",
+    "mc_version": "26.4"
+  },
+  "sync_version": 3,
+  "sync": [
+    {
+      "$platform_data": "",
+      "name": "modmenu",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar",
+      "version": "hlDwy5VJ"
+    },
+    {
+      "$platform_data": "",
+      "name": "fabric-api",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar",
+      "version": "7GNp109z"
+    },
+    {
+      "$platform_data": "",
+      "name": "simple-voice-chat",
+      "type": "mod",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/jIagR3Ed/voicechat-fabric-2.6.28%2B26.4.jar",
+      "version": "jIagR3Ed"
+    }
+  ],
+  "modify": []
+}
